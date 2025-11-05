@@ -1,4 +1,3 @@
-# Uso rápido
 
 Ejecución local:
 
