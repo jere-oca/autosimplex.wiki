@@ -63,8 +63,8 @@ La aplicación debería mostrar el siguiente resultado:
 ### Paso 4: Seleccionar *Resolver problema*
 ![Paso 4](https://github.com/user-attachments/assets/a206ab1f-68ce-4be4-97ec-f16791530c92)
 
-### ✅ Solución Óptima
-<img width="1045" height="443" alt="Resultado" src="https://github.com/user-attachments/assets/76856935-37ba-4aaf-a2a7-baea6b64e292" />
+### ✅ Solución Óptima y descarga en PDF
+<img width="1044" height="512" alt="image" src="https://github.com/user-attachments/assets/05ed50ec-7f78-4cfc-8a58-31448b766441" />
 
 ---
 ---
@@ -126,6 +126,6 @@ La aplicación debería mostrar el siguiente resultado:
 ### Paso 4: Seleccionar *Resolver problema*
 ![Paso 4](https://github.com/user-attachments/assets/a206ab1f-68ce-4be4-97ec-f16791530c92)
 
-### ✅ Solución Óptima
-<img width="1037" height="437" alt="image" src="https://github.com/user-attachments/assets/2813c559-3c7b-42d9-b1ec-4c97b321c934" />
+### ✅ Solución Óptima y descarga en PDF
+<img width="1043" height="509" alt="image" src="https://github.com/user-attachments/assets/b24bae66-5e15-421f-ad22-e04aa9d21a05" />
 
