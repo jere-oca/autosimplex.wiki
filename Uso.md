@@ -1,4 +1,4 @@
-Una vez instalada, se podrá acceder a la aplicación a través de http://localhost:5173/.
+Una vez instalada, se podrá acceder a la aplicación a través de http://localhost:3000/.
 
 Aquí se presentan dos ejemplos estándar de Programación Lineal, uno de maximización y otro de minimización, con sus soluciones óptimas.
 
@@ -36,7 +36,7 @@ $Z = 3x_1 + 2x_2$
 
 ---
 
-### ✅ Solución Óptima (Resultado Esperado)
+### Solución Óptima (Resultado Esperado)
 
 La aplicación debería mostrar el siguiente resultado:
 
@@ -60,10 +60,9 @@ La aplicación debería mostrar el siguiente resultado:
 ### Paso 4: Seleccionar *Resolver problema*
 ![Paso 4](https://github.com/user-attachments/assets/a206ab1f-68ce-4be4-97ec-f16791530c92)
 
-### ✅ Solución Óptima y descarga en PDF
+### Solución Óptima y descarga en PDF
 <img width="1044" height="512" alt="image" src="https://github.com/user-attachments/assets/05ed50ec-7f78-4cfc-8a58-31448b766441" />
 
----
 ---
 
 ##  2. Ejemplo de Minimización (Problema de Dieta)
@@ -99,7 +98,7 @@ $Z = 5x_1 + 8x_2$
 
 ---
 
-### ✅ Solución Óptima (Resultado Esperado)
+### Solución Óptima (Resultado Esperado)
 
 La aplicación debería mostrar el siguiente resultado:
 
@@ -123,6 +122,5 @@ La aplicación debería mostrar el siguiente resultado:
 ### Paso 4: Seleccionar *Resolver problema*
 ![Paso 4](https://github.com/user-attachments/assets/a206ab1f-68ce-4be4-97ec-f16791530c92)
 
-### ✅ Solución Óptima y descarga en PDF
+### Solución Óptima y descarga en PDF
 <img width="1043" height="509" alt="image" src="https://github.com/user-attachments/assets/b24bae66-5e15-421f-ad22-e04aa9d21a05" />
-
