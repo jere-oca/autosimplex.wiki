@@ -1,4 +1,4 @@
-Una vez instalada, se podrá acceder a la aplicación a través de http://localhost:3000/.
+Una vez instalada, se podrá acceder a la aplicación a través de http://localhost:5173/.
 
 Aquí se presentan dos ejemplos estándar de Programación Lineal, uno de maximización y otro de minimización, con sus soluciones óptimas.
 
