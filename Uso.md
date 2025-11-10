@@ -1,9 +1,6 @@
 Una vez instalada, se podrá acceder a la aplicación a través de http://localhost:3000/.
 
-## Guía de Usuario
-
 Aquí se presentan dos ejemplos estándar de Programación Lineal, uno de maximización y otro de minimización, con sus soluciones óptimas.
-
 
 ---
 
